@@ -1,0 +1,5 @@
+# Required for GitHub and other hosts with 100MB normal-git file limits.
+# Keep LFS narrowly scoped so the repo stays within typical free LFS quota.
+models/**/*.pth filter=lfs diff=lfs merge=lfs -text
+.venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so filter=lfs diff=lfs merge=lfs -text
+.venv/lib/python3.12/site-packages/llvmlite/binding/libllvmlite.so filter=lfs diff=lfs merge=lfs -text

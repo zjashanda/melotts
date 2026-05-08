@@ -1,0 +1,10 @@
+# Keep generated audio/results local unless explicitly needed.
+outputs/**
+!outputs/.gitkeep
+
+# Runtime/cache clutter.
+**/__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.cache/

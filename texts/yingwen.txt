@@ -1,0 +1,59 @@
+Turn on aircon
+Turn off aircon
+Cooling mode
+Heating mode
+De-humidification mode
+Fan mode
+Automatic mode
+Increase temperature
+Decrease temperature
+Adjust to hottest
+Adjust to coldest
+Too hot
+Too cold
+Sixteen degrees
+Seventeen degrees
+Eighteen degrees
+Nineteen degrees
+Twenty degrees
+Twenty-one degrees
+Twenty-two degrees
+Twenty-three degrees
+Twenty-four degrees
+Twenty-five degrees
+Twenty-six degrees
+Twenty-seven degrees
+Twenty-eight degrees
+Twenty-nine degrees
+Thirty degrees
+Increase fan speed
+Decrease fan speed
+High fan speed
+Mid fan speed
+Low fan speed
+Automatic fan speed
+Turn on left-right swing
+Turn on up-down swing
+Turn off left-right swing
+Turn off up-down swing
+Turn on self-cleaning
+Turn off self-cleaning
+Turn on quiet mode
+Turn off quiet mode
+Turn up volume
+Turn down volume
+Turn volume up to maximum
+Turn volume down to minimum
+Turn on turbo
+Turn off turbo
+Blow to the left
+Blow to the right
+Blow upward
+Blow downward
+Blow to the left a little
+Blow to the right a little
+Blow up  a little
+Blow down a little
+Blow to the middle
+Blow on me
+Don't blow on me

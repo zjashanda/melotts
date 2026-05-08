@@ -1,0 +1,4 @@
+interface:
+  display_name: "MeloTTS"
+  short_description: "Local Mandarin and English TTS synthesis"
+  default_prompt: "Use $melotts to synthesize local 16kHz mono WAV audio from a text file."
